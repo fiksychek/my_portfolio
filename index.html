@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио Миши</title>
+    <!-- Подключаем файл со стилями -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Подключаем Animate.css для дополнительных анимаций -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <!-- Подключаем Font Awesome для иконок -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Прогресс бар чтения -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Шапка сайта (Навигация) с анимацией появления -->
+    <header class="header animate__animated animate__fadeInDown">
+        <div class="container header-container">
+            <div class="logo">Миша</div>
+            <nav class="nav">
+                <a href="#about">Обо мне</a>
+                <a href="#skills">Навыки</a>
+                <a href="#works">Работы</a>
+                <a href="#process">Процесс</a>
+                <a href="#testimonials">Отзывы</a>
+                <a href="#contact">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Главная секция (Приветствие) с анимацией появления -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="animate__animated animate__fadeInUp">Привет, я Миша</h1>
+            <p class="animate__animated animate__fadeInUp animate__delay-1s">Веб-разработчик. Создаю современные и удобные сайты.</p>
+            <a href="#contact" class="btn animate__animated animate__fadeInUp animate__delay-2s">Связаться со мной</a>
+        </div>
+    </section>
+
+    <!-- Навыки ===== -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title scroll-animate">Мои навыки</h2>
+            <div class="skills-grid">
+                <div class="skill-card scroll-animate">
+                    <i class="fab fa-html5 skill-icon"></i>
+                    <h3>HTML5</h3>
+                    <div class="skill-progress">
+                        <div class="progress-fill" style="width: 90%"></div>
+                    </div>
+                    <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-card scroll-animate">
+                    <i class="fab fa-css3-alt skill-icon"></i>
+                    <h3>CSS3</h3>
+                    <div class="skill-progress">
+                        <div class="progress-fill" style="width: 85%"></div>
+                    </div>
+                    <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-card scroll-animate">
+                    <i class="fab fa-js skill-icon"></i>
+                    <h3>JavaScript</h3>
+                    <div class="skill-progress">
+                        <div class="progress-fill" style="width: 75%"></div>
+                    </div>
+                    <span class="skill-percent">75%</span>
+                </div>
+                <div class="skill-card scroll-animate">
+                    <i class="fab fa-python skill-icon"></i>
+                    <h3>Python</h3>
+                    <div class="skill-progress">
+                        <div class="progress-fill" style="width: 70%"></div>
+                    </div>
+                    <span class="skill-percent">70%</span>
+                </div>
+                <div class="skill-card scroll-animate">
+                    <i class="fas fa-gamepad skill-icon"></i>
+                    <h3>RenPy</h3>
+                    <div class="skill-progress">
+                        <div class="progress-fill" style="width: 80%"></div>
+                    </div>
+                    <span class="skill-percent">80%</span>
+                </div>
+                <div class="skill-card scroll-animate">
+                    <i class="fas fa-database skill-icon"></i>
+                    <h3>SQL</h3>
+                    <div class="skill-progress">
+                        <div class="progress-fill" style="width: 65%"></div>
+                    </div>
+                    <span class="skill-percent">65%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция "Мои работы" -->
+    <section id="works" class="works">
+        <div class="container">
+            <h2 class="section-title scroll-animate">Мои работы</h2>
+            <div class="works-grid">
+                <!-- Tiny Bunny -->
+                <div class="work-card scroll-animate">
+                    <div class="work-image">
+                        <img src="images/tiny-bunny.jpg" alt="Tiny Bunny Mod">
+                        <div class="work-overlay">
+                            <span>RenPy</span>
+                        </div>
+                    </div>
+                    <div class="work-content">
+                        <h3>Tiny Bunny Mutual Love</h3>
+                        <p>Мод по визуальной хоррор новелле. Добавляет новые сюжетные линии и концовки.</p>
+                        <div class="work-tags">
+                            <span class="tag">RenPy</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">Visual Novel</span>
+                        </div>
+                        <a href="#" class="work-link">
+                            Смотреть проект (скоро)
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- ViperLauncher -->
+                <div class="work-card scroll-animate">
+                    <div class="work-image">
+                        <img src="images/viper.jpg" alt="ViperLauncher">
+                        <div class="work-overlay">
+                            <span>HTML/CSS/JS</span>
+                        </div>
+                    </div>
+                    <div class="work-content">
+                        <h3>ViperLauncher</h3>
+                        <p>Максимальная производительность. Turbo-режим одной кнопкой. Удобный интерфейс для запуска игр.</p>
+                        <div class="work-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <a href="https://viperclient.com/" target="_blank" class="work-link">
+                            Смотреть проект →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--  Процесс работы ===== -->
+    <section id="process" class="process">
+        <div class="container">
+            <h2 class="section-title scroll-animate">Как я работаю</h2>
+            <div class="process-steps">
+                <div class="process-step scroll-animate">
+                    <div class="step-number">1</div>
+                    <i class="fas fa-comments step-icon"></i>
+                    <h3>Обсуждение</h3>
+                    <p>Обсуждаем проект, цели и пожелания</p>
+                </div>
+                <div class="process-step scroll-animate">
+                    <div class="step-number">2</div>
+                    <i class="fas fa-pencil-ruler step-icon"></i>
+                    <h3>Прототип</h3>
+                    <p>Создаю структуру и дизайн</p>
+                </div>
+                <div class="process-step scroll-animate">
+                    <div class="step-number">3</div>
+                    <i class="fas fa-code step-icon"></i>
+                    <h3>Разработка</h3>
+                    <p>Пишу чистый и понятный код</p>
+                </div>
+                <div class="process-step scroll-animate">
+                    <div class="step-number">4</div>
+                    <i class="fas fa-rocket step-icon"></i>
+                    <h3>Запуск</h3>
+                    <p>Тестирую и запускаю проект</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Сертификаты ===== -->
+    <section id="certificates" class="certificates">
+        <div class="container">
+            <h2 class="section-title scroll-animate">Мои сертификаты</h2>
+            <div class="certificates-grid">
+                <div class="certificate-card scroll-animate">
+                    <i class="fas fa-certificate"></i>
+                    <h3>HTML/CSS</h3>
+                    <p>Stepik Academy</p>
+                    <span class="cert-date">2024</span>
+                </div>
+                <div class="certificate-card scroll-animate">
+                    <i class="fas fa-certificate"></i>
+                    <h3>JavaScript</h3>
+                    <p>FreeCodeCamp</p>
+                    <span class="cert-date">2024</span>
+                </div>
+                <div class="certificate-card scroll-animate">
+                    <i class="fas fa-certificate"></i>
+                    <h3>Python Basics</h3>
+                    <p>Coursera</p>
+                    <span class="cert-date">2023</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы ===== -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title scroll-animate">Что говорят клиенты</h2>
+            <div class="testimonials-slider">
+                <div class="testimonial-card scroll-animate">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <p>Миша отлично справился с разработкой мода! Всё сделано качественно и в срок. Рекомендую!</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="images/client1.jpg" alt="Client">
+                        <div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card scroll-animate">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <p>ViperLauncher превзошел ожидания! Очень удобный интерфейс и высокая производительность.</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="images/client2.jpg" alt="Client">
+                        <div>
+                            <h4>Magmum</h4>
+                            <p>Dmitruy</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция "Обо мне" -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Обо мне</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Начинающий кодер, а также стример.</p>
+                    <p>Для меня важно не просто написать код, а решить задачу пользователя и бизнеса.</p>
+                    <div class="about-stats">
+                        <div class="about-stat">
+                            <span class="stat-value">10+</span>
+                            <span class="stat-label">Проектов</span>
+                        </div>
+                        <div class="about-stat">
+                            <span class="stat-value">5</span>
+                            <span class="stat-label">Клиентов</span>
+                        </div>
+                        <div class="about-stat">
+                            <span class="stat-value">2</span>
+                            <span class="stat-label">Года опыта</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="images/my-photo.jpg" alt="Миша" class="profile-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== НОВАЯ СЕКЦИЯ 5: Блог/Новости ===== -->
+    <section id="blog" class="blog">
+        <div class="container">
+            <h2 class="section-title scroll-animate">Последние записи</h2>
+            <div class="blog-grid">
+                <article class="blog-card scroll-animate">
+                    <div class="blog-date">
+                        <span class="day">15</span>
+                        <span class="month">Мар</span>
+                    </div>
+                    <h3>Как создать свой первый мод для Tiny Bunny</h3>
+                    <p>Пошаговое руководство по созданию модов на RenPy...</p>
+                    <a href="#" class="read-more">Читать далее →</a>
+                </article>
+                <article class="blog-card scroll-animate">
+                    <div class="blog-date">
+                        <span class="day">10</span>
+                        <span class="month">Мар</span>
+                    </div>
+                    <h3>Оптимизация производительности в играх</h3>
+                    <p>Советы по улучшению FPS и оптимизации кода...</p>
+                    <a href="#" class="read-more">Читать далее →</a>
+                </article>
+                <article class="blog-card scroll-animate">
+                    <div class="blog-date">
+                        <span class="day">5</span>
+                        <span class="month">Мар</span>
+                    </div>
+                    <h3>Топ-10 полезных библиотек JavaScript</h3>
+                    <p>Подборка лучших инструментов для веб-разработки...</p>
+                    <a href="#" class="read-more">Читать далее →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция "Контакты" -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title scroll-animate">Свяжитесь со мной</h2>
+            <form class="contact-form scroll-animate">
+                <div class="form-group">
+                    <input type="text" placeholder="Ваше имя" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Ваш Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Ваше сообщение" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn submit-btn">Отправить сообщение</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Миша</h3>
+                    <p>Веб-разработчик и создатель модов</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Соцсети</h3>
+                    <div class="social-links">
+                        <a href="https://t.me/fiksy64ek1" target="_blank"><i class="fab fa-telegram"></i></a>
+                        <a href="https://discord.com/users/fiksy64ek" target="_blank"><i class="fab fa-discord"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-twitch"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Навигация</h3>
+                    <a href="#about">Обо мне</a>
+                    <a href="#works">Работы</a>
+                    <a href="#contact">Контакты</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 @fiksy64ek1. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Кнопка наверх -->
+    <button id="scrollTop" class="scroll-top-btn" title="Наверх">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Подключаем JS -->
+    <script src="script.js"></script>
+</body>
+</html>
